@@ -1,0 +1,5 @@
+{
+  "message.dontbreaksable.break_denied": "Вы не можете ломать блоки на этой конструкции.",
+  "message.dontbreaksable.place_denied": "Вы не можете ставить блоки на этой конструкции.",
+  "message.dontbreaksable.interact_denied": "Вы не можете взаимодействовать с блоками на этой конструкции."
+}

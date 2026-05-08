@@ -1,0 +1,5 @@
+{
+  "message.dontbreaksable.break_denied": "You cannot break blocks on this sub-level.",
+  "message.dontbreaksable.place_denied": "You cannot place blocks on this sub-level.",
+  "message.dontbreaksable.interact_denied": "You cannot interact with blocks on this sub-level."
+}
