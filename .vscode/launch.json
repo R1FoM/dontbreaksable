@@ -1,0 +1,103 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - dontbreaksable",
+        "order": 0
+      },
+      "projectName": "dontbreaksable",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003ddontbreaksable%%F:\\mods\\dontbreaksable\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - dontbreaksable",
+        "order": 1
+      },
+      "projectName": "dontbreaksable",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003ddontbreaksable%%F:\\mods\\dontbreaksable\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - dontbreaksable",
+        "order": 2
+      },
+      "projectName": "dontbreaksable",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003ddontbreaksable%%F:\\mods\\dontbreaksable\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - dontbreaksable",
+        "order": 3
+      },
+      "projectName": "dontbreaksable",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\mods\\dontbreaksable\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003ddontbreaksable%%F:\\mods\\dontbreaksable\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Two Clients",
+      "preLaunchTask": "prepareClientRun",
+      "configurations": [
+        "Client",
+        "Client Alt"
+      ]
+    }
+  ]
+}
